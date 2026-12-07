@@ -1,0 +1,35 @@
+{
+  "claims_without_falsifier": 0,
+  "clauses": [
+    "tortoise: bool(verdict) raises",
+    "theta: demand() has no defaults",
+    "derived-tier: no instrument writes a rung",
+    "post4: detectors re-earn meaning against fixtures"
+  ],
+  "detectors": [
+    "dead",
+    "god_class",
+    "deep_nest",
+    "bare_except",
+    "unfalsifiable"
+  ],
+  "ladder": [
+    "FORCED",
+    "FORCED-on-cut",
+    "EMPIRICAL",
+    "CONDITIONAL",
+    "STIPULATED",
+    "UNPAID"
+  ],
+  "plates": [
+    "GATE",
+    "DETERMINISM",
+    "REPLAY",
+    "LEDGER",
+    "FALSIFIERS",
+    "NONCLAIMS",
+    "CANARY"
+  ],
+  "self_cap": "STIPULATED",
+  "suite": "forge meta-gate"
+}

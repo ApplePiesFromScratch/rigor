@@ -1,0 +1,70 @@
+# RIGOR: the procedure
+
+A claim is something with a check that can fail it. This page sets out the procedure the framework, PL-LEAN, chip and
+physics repositories follow, and the instruments in this repository that carry it out.
+
+## The procedure
+
+1. **Name V, G and θ before claiming anything.** If a claim doesn't say what alphabet it lives in, what operation it
+   uses, and where it refuses, it is not yet a claim.
+2. **Seal before you run.** Write what would show the claim false, hash it into the ledger (`tools/seal.py`), then
+   run. Amendments are sealed before the reads they govern. Failures go in the record (`tools/ledger.py`).
+3. **Every check carries a planted fault that must flip it.**
+   - A check that already fails on real data makes its plant vacuous, so report "plant vacuous" rather than "caught".
+   - Plant at both levels: real faults in the material, which test the instrument, and mutated readings, which test
+     the checker.
+   - `tools/mutation_probe.py` plants a fault in every check at once by changing one constant at a time, and lists the
+     checks whose verdict never flips.
+4. **Never edit a checker to make it pass.** If a check was stated wrong, record the failure, then state the check
+   correctly, with its own planted fault.
+5. **Compare every verdict with its recorded verdict.** A harness that fails on any change, in either direction, cannot
+   go quietly green or quietly red.
+6. **Two cuts before you believe a reading.** A result that moves when a stipulation changes belongs to the
+   stipulation. In physics' bias matrix the joint model is decided by the starting load, not by the model tag.
+7. **Report what was run and what was not,** with each number taken from tool output. Tier every claim: FORCED,
+   EMPIRICAL, CONDITIONAL, STIPULATED, PRESUMED or UNPAID.
+8. **Test the artifact people get, not your working copy.** Clone the repository fresh, or extract the zip, and run
+   from there. Two folder names that differ only by case are one folder on Windows and macOS (`tools/casecheck.py`).
+9. **Anchor the ledger outside itself.** The chain catches an edit to any line but the last. An edit to the last line
+   is caught only against a last hash kept somewhere you don't control (`tests/run.py`).
+
+## Goodhart, and normalisation
+
+- **Counts are readings, not targets.** "Zero axioms" and "plant caught" can be made true by contorting the work.
+  Log any proof that was reshaped only to satisfy the audit.
+- **A fraction is a reading of its denominator.** A live view that leaves unchecked claims out of the denominator can
+  show 100% paid while the whole library is half paid. Report both, and say which is which.
+- **When a predicted effect fails to appear, record it.** Don't tune the test until the effect shows.
+- **A normal form is a chosen representative promoted to "the" form.** Use one only behind a proved soundness
+  theorem, which is the only way it may say "same". Keep normal forms out of claims.
+- **Watch the route as well as the claim.** A tactic that looks up atoms with core `List.getD` carries propext into
+  every proof it writes, while no claim mentions it. Only the kernel audit sees it.
+
+## The Lean axiom auditor (`auditor/`)
+
+`#audit Prefix` lists, for every theorem, definition and axiom declaration:
+- the axioms it depends on (`collectAxioms`);
+- what Lean does not charge for: the constructors (distinctions), types, definitions and theorems it stands on.
+
+`#why thm ax` prints one path to an axiom, or "no path". `#leans Prefix` lists the outside theorems a body of work
+stands on.
+
+`gate.py` requires the clean declarations to carry no axioms, and each real plant to carry its axiom:
+- `Classical.em`;
+- `sorry`;
+- `simp`;
+- `omega`;
+- core `Nat.mul_assoc`;
+- an unused `axiom`;
+- a wildcard pattern over constructors;
+- core `List.getD`.
+
+What the audits show about Lean:
+- Several core lemmas (`Int.mul_comm`, `Nat.mul_assoc`, `Int.add_comm`…) are proved through `eq_self`, so they cost
+  propext.
+- A wildcard over constructors compiles through a binary AND on the constructor index, and its termination proof
+  costs propext.
+- The generated `mk.injEq` costs propext; `mk.inj` doesn't.
+- The distinction counts measure Lean's encoding as well as the framework's distinctions.
+
+The conflations catalogue is in `docs/CONFLATIONS.md`.

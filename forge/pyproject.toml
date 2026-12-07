@@ -1,0 +1,6 @@
+[project]
+name = "forge"
+version = "1.0.0"
+description = "One spine, two scales: a rigor harness that prices and refuses to certify"
+requires-python = ">=3.8"
+dependencies = []

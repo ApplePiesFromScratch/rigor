@@ -1,0 +1,15 @@
+name: forge
+on: [push, pull_request]
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: detectors re-earn their meaning
+        run: python forgectl.py selfcheck
+      - name: meta-gate
+        run: python tests/run.py
+      - name: the forge audits itself
+        run: python forgectl.py audit .

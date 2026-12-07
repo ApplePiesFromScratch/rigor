@@ -1,0 +1,11 @@
+name = "auditor"
+defaultTargets = ["Price", "Clean", "Plants"]
+
+[[lean_lib]]
+name = "Price"
+
+[[lean_lib]]
+name = "Clean"
+
+[[lean_lib]]
+name = "Plants"

@@ -1,0 +1,11 @@
+#!/bin/sh
+# check.sh: the instruments against their planted faults, the Lean auditor's gate, and the word lint over the docs.
+set -e
+export PATH="$HOME/.elan/bin:$PATH"
+python3 tests/run.py
+python3 tools/casecheck.py
+python3 tools/wordlint.py README.md docs/*.md
+(cd auditor && lake build > /dev/null && lake env lean Audit.lean 2>&1 | grep -o "AUDIT.*" | sed 's/AUDIT //' > audit.txt && python3 gate.py)
+(cd forge && python3 tests/run.py | tail -1 | grep -q "META-GATE PASSED") && echo "forge: META-GATE PASSED"
+(cd pl_verify && python3 tests/run.py | tail -1 | grep -q "BUILD PASSED") && echo "pl_verify: BUILD PASSED"
+echo "check.sh: all green"
