@@ -2,6 +2,8 @@
 
 [![check](https://github.com/ApplePiesFromScratch/rigor/actions/workflows/check.yml/badge.svg)](https://github.com/ApplePiesFromScratch/rigor/actions/workflows/check.yml)
 
+By James Pugmire. Formalised in Lean, Python and C with Claude (Anthropic) under his direction; see [Authorship](https://github.com/ApplePiesFromScratch/framework/blob/main/AUTHORSHIP.md).
+
 These are the tools and the procedure that the other repositories (framework, PL-LEAN, chip, physics) use to keep
 claims honest. Each tool is checked here against a fault planted to make it fail.
 
@@ -24,5 +26,14 @@ claims honest. Each tool is checked here against a fault planted to make it fail
 
 **Note on the ledger:** the chain catches an edit to any line but the last. To catch an edit to the last line, paste
 `verify`'s last hash somewhere you don't control. A pushed commit does this.
+
+## Authorship
+
+The model is James Pugmire's: Propagation Logic (V, G, θ and the operator P/G→Q), the rate calculus with no
+independent variable, de-reification, the error mechanics, relational mechanics and the useful pattern, and the
+pedagogy. He built the logic and the calculus first, as an independent researcher. The formalisation in Lean, Python
+and C was produced with Claude (Anthropic), working as the implementation tool under his direction: he set the rules,
+predicted where errors would enter, and caught the reifications the model kept reintroducing. The planted faults,
+sealed kill lines and audits here are his method for catching them. Full statement: [AUTHORSHIP.md](https://github.com/ApplePiesFromScratch/framework/blob/main/AUTHORSHIP.md).
 
 MIT (see LICENSE).
