@@ -1,0 +1,133 @@
+# source | section | entry   (four outside lists, taken whole)
+W2006 | Self-referential | Berry paradox
+W2006 | Self-referential | Brian's paradox
+W2006 | Self-referential | Curry's paradox
+W2006 | Self-referential | Epimenides paradox
+W2006 | Self-referential | Exception paradox
+W2006 | Self-referential | Grelling-Nelson paradox
+W2006 | Self-referential | Hegel's paradox
+W2006 | Self-referential | Liar paradox
+W2006 | Self-referential | Paradoxical combinator (Y combinator)
+W2006 | Self-referential | Petronius' paradox
+W2006 | Self-referential | Quine's paradox
+W2006 | Self-referential | Paradox of the Court
+W2006 | Self-referential | Russell's paradox
+W2006 | Self-referential | Richard's paradox
+W2006 | Self-referential | Shaynes Paradox
+W2006 | Self-referential | Don't read this
+W2006 | Self-referential | Intentionally blank page
+W2006 | Self-referential | Drasin's Paradox
+W2006 | Self-referential | Ordering a servant not to serve you
+W2006 | Vagueness | Ship of Theseus
+W2006 | Vagueness | Sorites paradox
+W2006 | Mathematical and statistical | Apportionment paradox
+W2006 | Mathematical and statistical | Arrow's paradox/Voting paradox
+W2006 | Mathematical and statistical | Benford's law
+W2006 | Mathematical and statistical | Elevator paradox
+W2006 | Mathematical and statistical | Inspection paradox
+W2006 | Mathematical and statistical | Interesting number paradox
+W2006 | Mathematical and statistical | Intransitive dice
+W2006 | Mathematical and statistical | Lindley's paradox
+W2006 | Mathematical and statistical | Low birth weight paradox
+W2006 | Mathematical and statistical | Missing dollar paradox
+W2006 | Mathematical and statistical | Statistical paradox
+W2006 | Mathematical and statistical | Will Rogers phenomenon
+W2006 | Mathematical and statistical | Wright's paradox
+W2006 | Probability | Berkson's paradox
+W2006 | Probability | Bertrand's paradox (probability)
+W2006 | Probability | Birthday paradox
+W2006 | Probability | Borel's paradox
+W2006 | Probability | Boy or Girl
+W2006 | Probability | Hodgson's paradox
+W2006 | Probability | Monty Hall problem
+W2006 | Probability | Simpson's paradox
+W2006 | Probability | Sleeping Beauty problem
+W2006 | Probability | Three cards problem
+W2006 | Probability | Two-envelope paradox
+W2006 | Geometry and topology | Banach–Tarski paradox
+W2006 | Geometry and topology | Gabriel's Horn or Torricelli's trumpet
+W2006 | Geometry and topology | Hausdorff paradox
+W2006 | Geometry and topology | Coastline paradox
+W2006 | Geometry and topology | Smale's paradox
+W2006 | Decision theoretic | Abilene paradox
+W2006 | Decision theoretic | Buridan's ass
+W2006 | Decision theoretic | Control paradox
+W2006 | Decision theoretic | Morton's fork
+W2006 | Decision theoretic | Paradox of hedonism
+W2006 | Decision theoretic | Newcomb's paradox
+W2006 | Decision theoretic | Kavka's toxin puzzle
+W2006 | Chemical | SAR paradox
+W2006 | Physical | Robert Boyle's self-flowing flask
+W2006 | Philosophical | Epicurean paradox (Problem of evil)
+W2006 | Philosophical | Free will and omniscience paradox
+W2006 | Philosophical | Grandfather paradox
+W2006 | Philosophical | Hutton's Paradox
+W2006 | Philosophical | Liberal paradox
+W2006 | Philosophical | Mere addition paradox
+W2006 | Philosophical | Moore's paradox
+W2006 | Philosophical | Nihilist paradox
+W2006 | Philosophical | Omnipotence paradox
+W2006 | Philosophical | Irresistible force paradox
+W2006 | Philosophical | Paradox of hedonism (listed twice)
+W2006 | Philosophical | Predestination paradox
+W2006 | Philosophical | Zeno's paradoxes
+W2006 | Psychological | Reverse psychology
+W2006 | Psychological | Be more spontaneous! / Relax!!
+W2006 | Psychological | "Bored airline pilots" announcements
+W2006 | Psychological | Mixed Messages
+W2006 | Psychological | Double bind structures
+W2006 | Psychological | Wanting what one cannot have
+W2006 | Psychological | Modern art aesthetics
+PHYS | Special relativity and related | Twin paradox
+PHYS | Special relativity and related | Ladder paradox
+PHYS | Special relativity and related | Supplee's paradox
+PHYS | Special relativity and related | Babinet's paradox
+PHYS | Statistical mechanics, cosmology, thermodynamics | Gibbs paradox
+PHYS | Statistical mechanics, cosmology, thermodynamics | Olbers' paradox
+PHYS | Statistical mechanics, cosmology, thermodynamics | Mpemba paradox
+PHYS | Mathematical idealizations | Zeno's paradoxes (listed again)
+PHYS | Mathematical idealizations | D'Alembert's paradox
+PHYS | Quantum mechanics | EPR paradox
+PHYS | Quantum mechanics | Schrödinger's cat paradox
+PHYS | Quantum gravity | Black hole information paradox
+PHYS | Arrow of time and causality | Grandfather paradox (listed again)
+PHYS | Arrow of time and causality | Loschmidt's paradox
+PHYS | Unexplained observations | GZK paradox
+PHYS | Unexplained observations | Heat death paradox
+PHYS | Unexplained observations | Fermi paradox
+ECON | economics | Ambiguity aversion
+ECON | economics | Arrow information paradox
+ECON | economics | Arrow's impossibility theorem
+ECON | economics | Bertrand paradox (economics)
+ECON | economics | Demographic-economic paradox
+ECON | economics | Downs–Thomson paradox
+ECON | economics | Easterlin paradox
+ECON | economics | Edgeworth paradox
+ECON | economics | Gibson's paradox
+ECON | economics | Giffen good
+ECON | economics | Green paradox
+ECON | economics | Grossman-Stiglitz Paradox
+ECON | economics | Jevons paradox
+ECON | economics | Leontief paradox
+ECON | economics | Lerner paradox
+ECON | economics | Lucas paradox
+ECON | economics | Metzler paradox
+ECON | economics | Mexican paradox
+ECON | economics | Paradox of competition
+ECON | economics | Paradox of plenty
+ECON | economics | Paradox of prosperity
+ECON | economics | Paradox of thrift
+ECON | economics | Paradox of toil
+ECON | economics | Paradox of voting
+ECON | economics | Polanyi's paradox
+ECON | economics | Resource curse
+ECON | economics | Scitovsky paradox
+ECON | economics | The Green Paradox (listed again)
+ECON | economics | The paradox of banknotes
+ECON | economics | Throw away paradox
+ECON | economics | Tullock paradox
+INF | infinity | Galileo's paradox
+INF | infinity | Hilbert's paradox of the Grand Hotel
+INF | infinity | Thomson's lamp
+INF | infinity | Ross–Littlewood paradox
+INF | infinity | Tristram Shandy paradox
