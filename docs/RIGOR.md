@@ -42,7 +42,15 @@ physics repositories follow, and the instruments in this repository that carry i
 
     Write the agreement, the inputs it holds on, and what each side takes as primitive. Do not write that one method
     `is`, `coincides with`, `reduces to` or `is known elsewhere as` the other, or that reaching the same output confirms
-    either. `tools/idlint.py` checks the wording against planted sentences; `docs/CONFLATIONS.md` lists the cases.
+    either. `tools/idlint.py` checks the wording against planted sentences; `docs/CONFLATIONS.md` lists the cases;
+    `docs/IDENTITY_VECTOR.md` takes the error apart into its variants.
+11. **A rule is thrown out or revised, and a revision may not breach THETA.** The rules here are outputs of the
+    mechanics they check, so they are revised the same way: read the new rule against the old on everything the old
+    one was checked on. Prior: every old plant and verdict still reads, or its change is named with the case that
+    moved it. During: the new rule runs with its own plants, and with sentences it must pass. After: the record
+    names the version and every change. A change with no case under it is a ratio against a still reading, THETA,
+    and is refused. So is a revision that adds a primitive no procedure reaches: an axiom of identity is one.
+    `tools/revise.py` checks lint revisions against `tools/revisions/RECORD.md`.
 
 ## Goodhart, and normalisation
 

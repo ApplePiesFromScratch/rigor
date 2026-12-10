@@ -6,6 +6,9 @@ python3 tests/run.py
 python3 tools/casecheck.py
 python3 tools/wordlint.py README.md docs/*.md
 python3 tools/idlint.py
+python3 tools/revise.py tools/revisions/idlint_v1.py tools/idlint.py
+python3 tools/revise.py --plant
+python3 paradox/check.py
 python3 tools/idlint.py --plant
 printf 'The sweep is known else''where as backpropagation.\n' > /tmp/_id_plant.md
 if python3 tools/idlint.py /tmp/_id_plant.md > /dev/null; then echo "idlint: PLANT MISSED"; exit 1; else echo "idlint: planted file caught"; fi

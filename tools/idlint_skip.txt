@@ -1,0 +1,1 @@
+tools/revisions/  # prior versions of the rule, kept for revise.py; their plants violate on purpose
