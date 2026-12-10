@@ -3,6 +3,10 @@ this page is the catalogue._
 
 # Conflations: agreement on a narrow alphabet read as identity
 
+Agreement is a relation between outputs. Identity of two methods would need what each takes as primitive to carry
+across, with every property that follows from it. Each table below proves an agreement and shows where the identity
+fails: on a wider alphabet, or in what each method takes to be prior (RIGOR rule 10).
+
 Each item comes with a proof that the two operations agree on a narrow alphabet, and a witness where they differ on a
 wider one. Lean items carry no axioms.
 
@@ -45,10 +49,26 @@ Notes on scope:
 | # | Two things | They agree on | They differ at | Where checked |
 |---|---|---|---|---|
 | K12 | refuse at each division / refuse only at the final ratio | every graph whose divisors are all anchored | 1/(1/0): the deferred ratio reads 0 where the graph has no value | PL-LEAN `PLC/Div.lean` `hidden_refusal`; C `-DNOCHECK` |
-| T1 | Schrödinger's order (state primary) / the path integral's order (configurations primary) | the outputs: the evolved state equals the sum over paths, exactly | the primitives coincide only while no two paths share a boundary slot (n ≤ 2) | physics `twoways` |
+| T1 | Schrödinger's order (state primary) / the path integral's order (configurations primary) | the outputs: the evolved state equals the sum over paths, exactly | what each takes as primitive, at every n: a state and the Hamiltonian as its generator, against relations between boundary configurations with the state as summary. Paths' own shares also stop matching the state readings at n = 3, the first shared boundary slot | physics `twoways` |
 | T2 | squaring after summing / summing the squares | slots reached by one path | 20 of 24 slots at n = 12 | physics `twoways` |
 | L1 | a ratio slot / a value slot | — | Lean core proves 1/0 = 2/0; Mathlib's `deriv` of a function with no rate is 0, the same reading as standing still | framework `carriers/lean/PropagationLogic.lean` `PL.Junk`; Mathlib source |
 | L2 | a normal form / the thing it labels | — | a normaliser that drops coefficients gives two different values one label | PL-LEAN `PLC/Ring.lean` `broken` |
 | L3 | an implication / an equation between propositions | — | `mk.inj` is free, `mk.injEq` costs propext | PL-LEAN audit |
 | L4 | two folder names that differ only by case | Linux | Windows and macOS merge them (`desk/` into `Desk/`) | `tools/casecheck.py` |
 | L5 | an edit anywhere in a hash-chained ledger | edits before the last line | an edit to the last line passes the chain alone; only an anchored last hash catches it | `tests/run.py` |
+
+
+## Methods whose outputs agree
+
+Each row is two methods whose outputs agree on the inputs named. The agreement is checked; the primitives are listed
+because the agreement does not carry them. Neither method is the other.
+
+| # | Two methods | Outputs agree on | What each takes as primitive | Where checked |
+|---|---|---|---|---|
+| M1 | readings under mix / dual numbers | pairs of fractions: (ac; ad + bc) | readings and three moves, no independent variable / the reals with an adjoined ε, ε² = 0 | PL-LEAN `paper/`, Table 1 |
+| M2 | readings carried through division / the textbook quotient rule | 300 random graphs with division | a quotient forced by undoing mix, θ at every node / the derivative of a function of an independent variable, by limits | PL-LEAN `bench/compare_div.py` |
+| M3 | the backward sweep / reverse-mode differentiation (backpropagation) | every graph of +, × and / (`back_fwd`) | a seed sent against the arrows of readings / adjoints of a function of real inputs | PL-LEAN `PLC/Graph.lean` |
+| M4 | the two-cut signal / the adjoint gradient | 5,200 of 5,200 edges on 200 networks | the nudge as a reading β = (0; 1), two cuts of one settle / a backward solve of the adjoint system | grow T1 |
+| M5 | the mid-fork weight / Simpson's rule | the weight 2/3, polynomials through cubic | the error ratio between forks / an integral over the reals, approximated by a fitted parabola | framework `history/dras-calculus` |
+| M6 | closure primality / classical primality | the verdicts on closures 2 to 59 | cancellation between patterns, no integers posited / divisibility of posited integers | framework `arithmetic/closure` |
+| M7 | carried load / thermodynamic state and path functions | endpoints set net change, route sets carried cost | magnitude and load as readings of one propagation / energy as a state, heat and work as transfers | framework `history/dras-calculus` |

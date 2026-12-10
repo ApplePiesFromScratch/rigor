@@ -27,6 +27,22 @@ physics repositories follow, and the instruments in this repository that carry i
    from there. Two folder names that differ only by case are one folder on Windows and macOS (`tools/casecheck.py`).
 9. **Anchor the ledger outside itself.** The chain catches an edit to any line but the last. An edit to the last line
    is caught only against a last hash kept somewhere you don't control (`tests/run.py`).
+10. **Agreeing outputs do not make two methods one.** Two methods can give the same outputs and still take different
+    things as primitive. Schrödinger's order takes a state as primary and the Hamiltonian as the generator of its
+    change. The path integral takes the relations between boundary configurations as primary, with the state as a
+    summary. As procedures their outputs are equal (physics `twoways`). As types they are two, and calling them
+    equivalent hides what each takes to be prior. The error runs in seven steps:
+    1. read an output O_S as a property of a posited S;
+    2. read an output O_T as a property of a posited T;
+    3. see that O_S resembles O_T;
+    4. assume S = T: the illegal step, identity read from resemblance;
+    5. import a property of T onto S;
+    6. show that S lacks it;
+    7. call S broken, by a standard it was never shown to owe.
+
+    Write the agreement, the inputs it holds on, and what each side takes as primitive. Do not write that one method
+    `is`, `coincides with`, `reduces to` or `is known elsewhere as` the other, or that reaching the same output confirms
+    either. `tools/idlint.py` checks the wording against planted sentences; `docs/CONFLATIONS.md` lists the cases.
 
 ## Goodhart, and normalisation
 
