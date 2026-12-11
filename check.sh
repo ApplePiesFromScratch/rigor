@@ -17,7 +17,7 @@ if python3 tools/idlint.py /tmp/_id_plant.md > /dev/null; then echo "idlint: PLA
 (cd auditor && lake build > /dev/null && lake env lean Audit.lean 2>&1 | grep -o "AUDIT.*" | sed 's/AUDIT //' > audit.txt && python3 gate.py)
 (cd forge && python3 tests/run.py | tail -1 | grep -q "META-GATE PASSED")
 echo "forge: META-GATE PASSED"
-(cd pl_verify && python3 tests/run.py | tail -1 | grep -q "BUILD PASSED")
+(cd pl_verify && if python3 tests/run.py > /tmp/plverify_out.txt 2>&1; then :; fi; tail -6 /tmp/plverify_out.txt; tail -1 /tmp/plverify_out.txt | grep -q "BUILD PASSED")
 echo "pl_verify: BUILD PASSED"
 python3 tools/shlint.py
 python3 tools/shlint.py --plant
