@@ -106,6 +106,7 @@ def errors():   # the author's own (Claude's) errors in this work, from the ledg
         R("E24", "self", "critique round 2 written before the run it describes; the run contradicts three of its four points", "R.inclusion W.none X.untested G.calorie H.revised H.anchored H.caught_self"),
         R("E25", "self", "the paper gate's layout check, a negated grep under set -e, could not fail", "X.untested W.none G.tool H.revised H.anchored H.caught_self"),
         R("E26", "self", "verdicts behind '&& echo' in the rigor and PL-LEAN gates could not fail", "X.untested W.none G.calorie G.tool H.standing H.revised H.anchored H.caught_self"),
+        R("E28", "self", "'every claim behind those lines held when rerun': true here, false on CI, where pl_verify had never run", "R.inclusion W.count X.one_for_all X.past_edge G.calorie H.revised H.anchored H.caught_self G.check_fail"),
         R("E27", "self", "a sentence for rigor's planted-fault rule attached to rule 9, chip's number for that rule", "R.identity W.name G.calorie H.revised H.anchored H.caught_self"),
     ]
 

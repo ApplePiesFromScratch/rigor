@@ -9,8 +9,11 @@ change: the case that moved it. A dropped plant is listed as `retired: <sentence
   with an overfull box in the log, because `sh` exempts a negated command from `set -e`; the sweep then found the
   same shape in rigor's own gate (forge and pl_verify verdicts behind `&& echo`), in 19 lines of PL-LEAN's gate (the
   bench claims the paper cites, the no-check demo, the ledger behind `|| true`) and in chip's demo benches. Every
-  claim behind those lines held when rerun; the lines could not have shown a failure. Rule 3 gained its last
-  sentence.
+  claim behind those lines held when rerun in this workspace; the lines could not have shown a failure. Rule 3
+  gained its last sentence.
+- The first CI run after the rewrite failed: pl_verify's check had never run on CI, because `sympy` was not installed
+  there, and the old `&& echo` line hid the import error behind a green run. The workflow now installs it. The
+  claim "held when rerun" was true in this workspace, which has sympy, and not on CI.
 
 ## idlint
 
