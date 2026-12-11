@@ -1,1 +1,3 @@
 tools/revisions/  # prior versions of the rule, kept for revise.py; their plants violate on purpose
+matrix/KILL_LINES.md:5  # sealed (ledger event 6); 'is nothing but' states a definition as a reduction; kept as sealed and entered as reading E-seal in matrix/corpora.py
+matrix/corpora.py  # the corpus of readings quotes the phrasing it studies (readings E1, E3, E4, E19, G21)

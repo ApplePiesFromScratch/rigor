@@ -1,0 +1,37 @@
+"""Hand coding of 30 paradox entries on eight coordinates, written before the keyword coder was run (kill line M4).
+The author of this file also wrote the coder, so agreement measures how well the coder's word rules follow the
+author's reading."""
+CHECKED = ("R.identity", "R.possession", "X.self_input", "X.level_cross", "X.unending", "X.one_for_all",
+           "C.two_slot", "C.model")
+HAND = {
+    "Berry paradox": {"X.self_input", "R.possession"},
+    "Curry's paradox": {"X.self_input"},
+    "Grelling-Nelson paradox": {"X.self_input", "R.possession"},
+    "Liar paradox": {"X.self_input", "C.two_slot"},
+    "Russell's paradox": {"X.self_input"},
+    "Ship of Theseus": {"R.identity"},
+    "Sorites paradox": {"C.two_slot"},
+    "Arrow's paradox/Voting paradox": {"X.level_cross"},
+    "Benford's law": {"R.possession"},
+    "Intransitive dice": {"R.possession"},
+    "Lindley's paradox": {"R.identity"},
+    "Will Rogers phenomenon": {"X.level_cross", "R.possession"},
+    "Bertrand's paradox (probability)": {"R.identity"},
+    "Monty Hall problem": set(),
+    "Simpson's paradox": {"X.level_cross", "R.possession"},
+    "Sleeping Beauty problem": {"R.identity"},
+    "Banach–Tarski paradox": {"R.possession"},
+    "Coastline paradox": {"R.possession"},
+    "Buridan's ass": {"C.two_slot"},
+    "Newcomb's paradox": set(),
+    "Twin paradox": {"X.one_for_all"},
+    "Ladder paradox": {"X.one_for_all"},
+    "Gibbs paradox": {"R.identity"},
+    "Olbers' paradox": {"X.unending", "C.model"},
+    "D'Alembert's paradox": {"X.unending"},
+    "EPR paradox": {"R.possession"},
+    "Giffen good": {"C.model", "X.one_for_all"},
+    "Paradox of thrift": {"X.level_cross"},
+    "Galileo's paradox": {"X.unending"},
+    "Thomson's lamp": {"X.unending"},
+}

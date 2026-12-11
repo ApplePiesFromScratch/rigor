@@ -21,6 +21,7 @@ claims honest. Each tool is checked here against a fault planted to make it fail
 | `pl_verify/` | a grader for model math derivations: verdicts tiered, priced and sealed, never a solver; GSM8K calibration | its own build gate |
 | `docs/RIGOR.md` | the procedure, Goodhart and normalisation, the Lean auditor | |
 | `docs/IDENTITY_VECTOR.md` | the error's variants, where formal systems install it, the mirror error | |
+| `matrix/` | a heuristics matrix read through relations only, run through itself, three critique rounds, the author and language | an inconsistent rename; the history ledger switched off |
 | `paradox/` | 132 paradoxes from four outside lists, kill lines sealed first, 13 run in exact arithmetic | three planted bad entries; a plant per demonstration |
 | `docs/CONFLATIONS.md` | agreement read as identity: K1–K12, T1–T2, L1–L5, and methods whose outputs agree, M1–M7 | |
 
