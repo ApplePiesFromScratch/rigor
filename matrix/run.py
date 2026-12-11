@@ -102,7 +102,9 @@ def main():
         surv &= set(model.mine(base, s, l))
     say(f"- **M5** (half the patterns survive every threshold): {'HELD' if 2 * len(surv) >= len(central) else 'KILLED'}: {len(surv)} of {len(central)} survive all {len(model.SWEEP)} settings (support 3 to 6, lift 5/4 to 2).")
     ch = sum(tA[i]["patterns"] != tA[i - 1]["patterns"] for i in range(1, 6))
-    say(f"- **M6** (James: the pattern set changes in at least 3 of the first 6 passes): {'HELD' if ch >= 3 else 'KILLED'} as worded ({ch} of 5 transitions changed). See the loop below: until pass 7 the change came from copies of unchanged readings.")
+    histA = [t_["pass_no"] for t_ in tA if any(s == "history" for s, _ in t_["revisions"])]
+    say(f"- **M6** (James: the pattern set changes in at least 3 of the first 6 passes): {'HELD' if ch >= 3 else 'KILLED'} as worded ({ch} of 5 transitions changed). "
+        + (f"See the loop below: until pass {histA[0]} the change came from copies of unchanged readings." if histA else "See the loop below: the change came from copies of unchanged readings, which the loop never caught."))
     say()
 
     # ---------------- the loop alone

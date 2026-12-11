@@ -1,7 +1,9 @@
 # RIGOR: the procedure
 
-A claim is something with a check that can fail it. This page sets out the procedure the framework, PL-LEAN, chip and
-physics repositories follow, and the instruments in this repository that carry it out.
+A claim is something with a check that can fail it. This page records rules that came out of failures in the framework,
+PL-LEAN, chip, physics and grow repositories, and the instruments in this repository that run them. Each rule is a
+record of a case that went wrong, kept because the case recurred. None is prior to the checks it came from, and each is
+revised under rule 11, with the case that moves it.
 
 ## The procedure
 
@@ -15,6 +17,9 @@ physics repositories follow, and the instruments in this repository that carry i
      the checker.
    - `tools/mutation_probe.py` plants a fault in every check at once by changing one constant at a time, and lists the
      checks whose verdict never flips.
+   A check whose failure the script cannot see has not been run either: under `set -e`, a negated command, any
+   command before the last in an `&&` list, and any pipe stage before the last can fail while the gate prints green.
+   `tools/shlint.py` flags them; a line that keeps one carries `# status:` naming what reads its result.
 4. **Never edit a checker to make it pass.** If a check was stated wrong, record the failure, then state the check
    correctly, with its own planted fault.
 5. **Compare every verdict with its recorded verdict.** A harness that fails on any change, in either direction, cannot

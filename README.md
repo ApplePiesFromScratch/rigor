@@ -4,8 +4,9 @@
 
 By James Pugmire. Formalised in Lean, Python and C with Claude (Anthropic) as a research peer; see [Authorship](https://github.com/ApplePiesFromScratch/framework/blob/main/AUTHORSHIP.md).
 
-These are the tools and the procedure that the other repositories (framework, PL-LEAN, chip, physics) use to keep
-claims honest. Each tool is checked here against a fault planted to make it fail.
+These are the tools, and the rules recorded from past failures, that the other repositories (framework, PL-LEAN, chip,
+physics, grow) run on their claims. Each tool is checked here against a fault planted to make it fail, and each rule is
+revised only with the case that moved it (`docs/RIGOR.md` rule 11, `tools/revisions/RECORD.md`).
 
 | Path | What | Planted fault it must catch |
 |---|---|---|
@@ -14,6 +15,7 @@ claims honest. Each tool is checked here against a fault planted to make it fail
 | `tools/wordlint.py` | the refused words: a reading written as a property | a refused word in a file |
 | `tools/mutation_probe.py` | a planted fault for every check at once: change one constant at a time and record whether the verdict flips (run on framework's carriers: 84 of 123 flip) | lists, does not judge |
 | `tools/idlint.py` | agreeing outputs written as one method, and its variants (RIGOR rule 10) | sixteen planted sentences; eight that must pass |
+| `tools/shlint.py` | a check in a `set -e` gate whose failure the gate cannot see (RIGOR rule 3) | five planted lines; eight safe forms that must pass |
 | `tools/revise.py` | a rule revised without an anchor for each change (RIGOR rule 11) | a silently dropped plant |
 | `tools/casecheck.py` | two paths differing only by case (Windows and macOS merge them) | `Desk/` beside `desk/` |
 | `auditor/` | the Lean axiom auditor: `#audit`, `#why`, `#leans`, and `gate.py` | eight real Lean plants (em, sorry, simp, omega, core `Nat.mul_assoc`, an unused axiom, a wildcard over constructors, core `List.getD`), plus two mutated readings |

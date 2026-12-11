@@ -3,6 +3,15 @@
 Each entry names a revised rule's version (sha256 prefix), what it was revised from, and the anchor for every
 change: the case that moved it. A dropped plant is listed as `retired: <sentence>` with its anchor.
 
+## RIGOR rule 3, and shlint
+
+- shlint version 0f62d06b24dce327, a new check under rule 3. Anchor: the paper gate's layout check (`! grep -q Overfull`) passed
+  with an overfull box in the log, because `sh` exempts a negated command from `set -e`; the sweep then found the
+  same shape in rigor's own gate (forge and pl_verify verdicts behind `&& echo`), in 19 lines of PL-LEAN's gate (the
+  bench claims the paper cites, the no-check demo, the ledger behind `|| true`) and in chip's demo benches. Every
+  claim behind those lines held when rerun; the lines could not have shown a failure. Rule 3 gained its last
+  sentence.
+
 ## idlint
 
 - version f45207399d7440e2: the first rule (agreeing outputs written as one method). Anchor: James Pugmire's reading of the
@@ -12,3 +21,9 @@ change: the case that moved it. A dropped plant is listed as `retired: <sentence
   Changed: quoted strings in code count as claims (anchor: "classical primality coincide on every closure" sat
   inside a Python string and passed v1); the named-method pattern needs "the" (anchor: "are adjoint" in
   logic/modus, a mathematical term). No plant retired.
+- version cab909872427157b, revised from 4ea177a532e48359. Added: the agent variant, intention verbs (demands, knows, believes, prefers, ...)
+  given to an abstraction or to one of our own tools, with three plants, and three sentences that must pass (a
+  procedure reporting its own run: "the gate refuses a carrier", "running the rule gives"; and a denial of agency).
+  Anchor: James Pugmire's instruction not to reify rigor, and the sweep's hits: "the diary's own rigor demands"
+  (framework peano), "What the gate demands" (framework lesson 06), "the kernel refuses to pretend otherwise"
+  (framework lesson 01). No plant retired.

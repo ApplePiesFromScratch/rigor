@@ -49,7 +49,10 @@ Lean's kernel, asked directly (`#print axioms`), shows the jump written as axiom
 | `funext` | `(∀ x, f x = g x) → f = g` | two functions with the same outputs everywhere are one function; Lean derives it from `Quot.sound` |
 | `Classical.choice` | a nonempty type has a chosen member | a carrier posited with no procedure that reaches it (steps 1–2) |
 
-PL-LEAN's gate refuses all four, and its 155 hand-written declarations need none. Its signed counts keep "weigh
+PL-LEAN's gate refuses all four, and its hand-written declarations need none. `PLC/Identity.lean` states the
+step in the kernel: two graphs built from different moves, `x + x` and `2 × x`, give the same reading for every
+assignment and every pin, with no axioms (`agree_everywhere`), and are two graphs (`distinct`). The planted step to
+"one procedure" (`Plants.fun_identity`, by `funext`) carries `Quot.sound`, and nothing else. Its signed counts keep "weigh
 equal" as a relation and never take the quotient; its polynomial normaliser treats matching normal forms as labels,
 which prove nothing until the soundness theorem is used. These axioms are consistent choices, and most formal
 mathematics uses them throughout for good reasons of convenience. The point is narrower: they are stipulations, and
