@@ -14,6 +14,9 @@ change: the case that moved it. A dropped plant is listed as `retired: <sentence
 - The first CI run after the rewrite failed: pl_verify's check had never run on CI, because `sympy` was not installed
   there, and the old `&& echo` line hid the import error behind a green run. The workflow now installs it. The
   claim "held when rerun" was true in this workspace, which has sympy, and not on CI.
+- With sympy installed, CI showed pl_verify's committed manifest missing: an ignore pattern for the pipeline's
+  working output also matched `manifests/plverify_manifest.json`, so it was never committed (rule 8, the artifact
+  people get). The pattern now matches only the working output, and the manifest is committed.
 
 ## idlint
 

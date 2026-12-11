@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
 bench/out/
-plverify_manifest.json
+/plverify_manifest.json
