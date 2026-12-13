@@ -22,6 +22,7 @@ revised only with the case that moved it (`docs/RIGOR.md` rule 11, `tools/revisi
 | `forge/` | plates price a whole repository; detectors price structure inside a file; one Finding ladder | its own meta-gate, including a tampered chain that must fail replay |
 | `pl_verify/` | a grader for model math derivations: verdicts tiered, priced and sealed, never a solver; GSM8K calibration | its own build gate |
 | `docs/RIGOR.md` | the procedure, Goodhart and normalisation, the Lean auditor | |
+| `docs/BRIDGES.md` | the bridge move across fields: two cut systems, one equation, the toll dropped | |
 | `docs/IDENTITY_VECTOR.md` | the error's variants, where formal systems install it, the mirror error | |
 | `matrix/` | a heuristics matrix read through relations only, run through itself, three critique rounds, the author and language | an inconsistent rename; the history ledger switched off |
 | `paradox/` | 132 paradoxes from four outside lists, kill lines sealed first, 13 run in exact arithmetic | three planted bad entries; a plant per demonstration |

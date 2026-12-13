@@ -117,11 +117,11 @@ The ones without a demanded slot include the Latin and Russian forms and the exp
 
 | prose | words | 'it is' per 1000 | copula per 1000 | 'has' forms per 1000 | nominalisations per 1000 |
 |---|---|---|---|---|---|
-| six repository READMEs | 6398 | 2.34 | 28.60 | 3.75 | 24.07 |
+| six repository READMEs | 6647 | 2.41 | 28.58 | 3.76 | 24.37 |
 | the workbook | 9595 | 1.88 | 30.33 | 4.17 | 28.87 |
 | this page (previous run) | 1234 | 4.86 | 21.88 | 4.05 | 16.21 |
 
-This page is written in the grammar it reads. Against the repository READMEs it runs higher on 'it is' (4.86 against 2.34),
+This page is written in the grammar it reads. Against the repository READMEs it runs higher on 'it is' (4.86 against 2.41),
 lower on the copula and lower on nominalisations. None of its rates reaches zero: the tool uses
 the syntax to report on the syntax, and a page that claimed zero would be making the cut it describes.
 

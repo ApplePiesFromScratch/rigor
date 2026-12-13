@@ -49,6 +49,11 @@ revised under rule 11, with the case that moves it.
     `is`, `coincides with`, `reduces to` or `is known elsewhere as` the other, or that reaching the same output confirms
     either. `tools/idlint.py` checks the wording against planted sentences; `docs/CONFLATIONS.md` lists the cases;
     `docs/IDENTITY_VECTOR.md` takes the error apart into its variants.
+    The general move, in James Pugmire's statement: two incompatible cut systems are joined by a bridge (=, ≅, ≃, ↔),
+    the proof takes inside the second the step that is illegal in the first, and the side conditions that paid for
+    the crossing are dropped when stating what was proved. Mechanically: the proof uses hypotheses H; the stated
+    result lists H minus the toll; the difference is readable by comparing the two lists, and every witness in
+    `docs/BRIDGES.md` is a case where an input met the stated result and failed the dropped part of H.
 11. **A rule is thrown out or revised, and a revision may not breach THETA.** The rules here are outputs of the
     mechanics they check, so they are revised the same way: read the new rule against the old on everything the old
     one was checked on. Prior: every old plant and verdict still reads, or its change is named with the case that

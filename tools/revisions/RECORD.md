@@ -3,6 +3,14 @@
 Each entry names a revised rule's version (sha256 prefix), what it was revised from, and the anchor for every
 change: the case that moved it. A dropped plant is listed as `retired: <sentence>` with its anchor.
 
+## RIGOR rule 10
+
+- Revised: the general move added (a bridge between incompatible cut systems, the illegal step taken on the far
+  side, the side conditions dropped from the statement), described mechanically: the proof's hypotheses against
+  the stated result's, and the difference between them. A first draft stated it as a requirement; James Pugmire
+  answered "mechanical descriptions not axioms", and it was recast. Anchor: James Pugmire's statement of the move, and `docs/BRIDGES.md`, which
+  finds it in about twenty fields, including this framework's own `hidden_refusal`.
+
 ## RIGOR rule 3, and shlint
 
 - shlint version 0f62d06b24dce327, a new check under rule 3. Anchor: the paper gate's layout check (`! grep -q Overfull`) passed
