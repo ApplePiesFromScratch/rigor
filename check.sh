@@ -20,5 +20,7 @@ echo "forge: META-GATE PASSED"
 (cd pl_verify && if python3 tests/run.py > /tmp/plverify_out.txt 2>&1; then :; fi; tail -6 /tmp/plverify_out.txt; tail -1 /tmp/plverify_out.txt | grep -q "BUILD PASSED")
 echo "pl_verify: BUILD PASSED"
 python3 tools/shlint.py
+python3 tools/projlint.py tools/cuts.txt README.md docs/*.md
+python3 tools/projlint.py --plant
 python3 tools/shlint.py --plant
 echo "check.sh: all green"

@@ -68,8 +68,8 @@ A check made while writing this page shows why the property test is not enough. 
 ε² = 0. Readings here contain (0; 1), and by the mix rule (0; 1) mixed with itself is (0·0; 1·0 + 0·1) = (0; 0).
 Step 6 of the seven, "show S lacks the imported property", fails: the property has a reading here, as an output. A
 reviewer could then run the jump with the positive verdict, "so the readings are dual numbers". What differs is
-the derivation order. Dual numbers are given ε and derive the product from ε² = 0. Here mix is given, and (0; 1) is
-one reading among the others (grow's nudge β). The type lives in what comes first, which a property check never
+the derivation order. Dual numbers are given ε and derive the product from ε² = 0. In the calculus mix is given, one of the three moves
+(PLC.Identity defines it on pairs of signed counts), and (0; 1) is one reading among the others (grow's nudge β). The type lives in what comes first, which a property check never
 reads.
 
 ## 6. Paradoxes: the vector at work
