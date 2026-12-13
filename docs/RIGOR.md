@@ -61,6 +61,14 @@ revised under rule 11, with the case that moves it.
     names the version and every change. A change with no case under it is a ratio against a still reading, THETA,
     and is refused. So is a revision that adds a primitive no procedure reaches: an axiom of identity is one.
     `tools/revise.py` checks lint revisions against `tools/revisions/RECORD.md`.
+12. **A claim's reading comes from the procedure the claim names.** A claim that something exists or holds is read by
+    the procedure that would produce its reading; with none named, the reading is THETA. A request for that procedure
+    is not a counter-claim: it names no reading of its own, so it has nothing to produce. The steps sit on the
+    claim's side. Where the claimed thing is placed beyond every procedure (unobserved, inaccessible), its reading is
+    THETA by that placement, and a reader who goes without it owes no procedure for the absence. Mechanically, the
+    inversion reads a refusal as if it were a reading: the skeptic is asked to produce "absent" where the claim never
+    produced "present". Example: a claim to speak without talking, whose showing would need talking, has no reading;
+    asking for the showing is not a claim that it is false.
 
 ## Goodhart, and normalisation
 

@@ -3,6 +3,14 @@
 Each entry names a revised rule's version (sha256 prefix), what it was revised from, and the anchor for every
 change: the case that moved it. A dropped plant is listed as `retired: <sentence>` with its anchor.
 
+## RIGOR rule 12
+
+- Added: a claim's reading comes from the procedure it names, and a request for that procedure names no reading and
+  owes none. Anchor: in a session of December 2026 this framework's assistant asked the skeptic of a substance claim
+  to show the absence, and withdrew it when James Pugmire gave the speaking-without-talking case; an early entry in
+  his notes describes the same inversion. The insight was found missing from every repository by a search for it
+  on 14 December 2026.
+
 ## RIGOR rule 10
 
 - Revised: the general move added (a bridge between incompatible cut systems, the illegal step taken on the far
