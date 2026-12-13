@@ -170,7 +170,11 @@ still crossing for free.
 Described mechanically, the move leaves a trace: the proof uses hypotheses H, the stated result lists fewer, and
 the difference is the toll. In Lean the toll sits in the theorem's hypotheses and the kernel carries it with every
 use; it drops out in the prose summary. A check could read a theorem's hypotheses and the summary sentence that
-names its conclusion, and print the hypotheses the sentence leaves out. That check is not built yet.
+names its conclusion, and print the hypotheses the sentence leaves out. PL-LEAN builds it: `#tolls` has Lean print
+each theorem's hypotheses, and `tools/tolls.py` looks for a recorded wording of each in every paragraph that cites
+the theorem, with plants for a dropped toll and for a hypothesis it has no wording for. `PLC.Bridge` describes the
+crossing itself in Lean, with division as the instance. The script finds a wording, not whether the sentence keeps it
+as a condition, and it reads only paragraphs that cite a theorem by name.
 
 ## Sources
 
